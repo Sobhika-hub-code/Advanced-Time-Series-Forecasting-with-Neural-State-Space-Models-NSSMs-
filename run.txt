@@ -1,0 +1,5 @@
+venv\Scripts\activate
+
+python data/generate_synthetic.py
+
+python train.py --data data/synth.csv && python evaluate.py
